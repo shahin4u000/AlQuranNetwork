@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "thumbnail-designer",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "http-server", "C:\\Users\\kazis\\Downloads", "-p", "8732", "-c-1"],
+      "port": 8732
+    },
+    {
+      "name": "alquran-network",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "http-server", "C:\\Users\\kazis\\OneDrive\\Pictures\\Code", "-p", "8744", "-c-1"],
+      "port": 8744
+    }
+  ]
+}

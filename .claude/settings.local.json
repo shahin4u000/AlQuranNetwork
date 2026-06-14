@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($p = \"C:\\\\Users\\\\kazis\\\\Downloads\\\\thumbnail-designer.html\"; $html = [System.IO.File]::ReadAllText\\($p, [System.Text.Encoding]::UTF8\\); $m = [regex]::Match\\($html, 'const isAr=.+?;'\\); $bs=[char]92; $new = 'const isAr=/[' + $bs + 'u0600-' + $bs + 'u06FF' + $bs + 'u0750-' + $bs + 'u077F' + $bs + 'uFB50-' + $bs + 'uFDFF' + $bs + 'uFE70-' + $bs + 'uFEFF]/.test\\(t.text\\);'; $html = $html.Remove\\($m.Index, $m.Length\\).Insert\\($m.Index, $new\\); [System.IO.File]::WriteAllText\\($p, $html, \\(New-Object System.Text.UTF8Encoding $false\\)\\); $check = [System.IO.File]::ReadAllText\\($p, [System.Text.Encoding]::UTF8\\); [regex]::Match\\($check, 'const isAr=.+?;'\\).Value)",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell($ErrorActionPreference='Stop'; $tokens=$null; $errors=$null; [System.Management.Automation.Language.Parser]::ParseFile\\(\"C:\\\\QuranVideoMaker\\\\quran-video-maker-single-file-gui-alpha-mask.ps1\", [ref]$tokens, [ref]$errors\\) | Out-Null; if \\($errors.Count -eq 0\\) { \"PARSE OK - no syntax errors\" } else { \"SYNTAX ERRORS: $\\($errors.Count\\)\"; $errors | Select-Object -First 20 | ForEach-Object { \"Line $\\($_.Extent.StartLineNumber\\): $\\($_.Message\\)\" } })",
+      "PowerShell($f = Get-Item \"C:\\\\QuranVideoMaker\\\\quran-video-maker-single-file-gui-alpha-mask.ps1\"; \"Size bytes: $\\($f.Length\\)\"; \"Last write: $\\($f.LastWriteTime\\)\")",
+      "PowerShell(& \"C:\\\\QuranVideoMaker\\\\Test-VerseGaps.ps1\" -Path \"C:\\\\Users\\\\kazis\\\\Videos\\\\LA\\\\T1-ak-Saidul.mp4\")",
+      "PowerShell(Remove-Item \"$env:TEMP\\\\vstest\" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item \"$env:TEMP\\\\ak_timeline.jpg\" -Force -ErrorAction SilentlyContinue; \"cleaned\")",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget"
+    ]
+  }
+}
